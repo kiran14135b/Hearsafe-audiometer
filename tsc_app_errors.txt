@@ -1,0 +1,33 @@
+src/hooks/educator/useEducatorDashboard.ts(54,55): error TS2339: Property 'id' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(57,19): error TS2339: Property 'overall_status' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(57,54): error TS2339: Property 'overall_status' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(57,87): error TS2339: Property 'overall_status' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(60,61): error TS2339: Property 'class' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(62,62): error TS2339: Property 'class' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(63,93): error TS2339: Property 'id' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(63,102): error TS2339: Property 'student_id' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(67,59): error TS2339: Property 'overall_status' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(68,57): error TS2339: Property 'overall_status' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(69,61): error TS2339: Property 'overall_status' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(70,59): error TS2339: Property 'overall_status' does not exist on type 'never'.
+src/hooks/educator/useEducatorDashboard.ts(70,92): error TS2339: Property 'overall_status' does not exist on type 'never'.
+src/hooks/educator/useEducatorScreenings.ts(49,55): error TS2339: Property 'id' does not exist on type 'never'.
+src/hooks/educator/useEducatorScreenings.ts(59,54): error TS2339: Property 'id' does not exist on type 'never'.
+src/hooks/educator/useEducatorScreenings.ts(59,64): error TS2339: Property 'student_id' does not exist on type 'never'.
+src/hooks/educator/useEducatorScreenings.ts(61,21): error TS2698: Spread types may only be created from object types.
+src/hooks/educator/useEducatorScreenings.ts(62,55): error TS2339: Property 'first_name' does not exist on type 'never'.
+src/hooks/educator/useEducatorScreenings.ts(62,77): error TS2339: Property 'last_name' does not exist on type 'never'.
+src/hooks/educator/useEducatorScreenings.ts(63,37): error TS2339: Property 'class' does not exist on type 'never'.
+src/hooks/educator/useEducatorScreenings.ts(64,40): error TS2339: Property 'screening_status' does not exist on type 'never'.
+src/hooks/educator/useEducatorScreenings.ts(64,75): error TS2339: Property 'screening_status' does not exist on type 'never'.
+src/hooks/educator/useEducatorStudents.ts(61,41): error TS2339: Property 'id' does not exist on type 'never'.
+src/hooks/educator/useEducatorStudents.ts(67,21): error TS2698: Spread types may only be created from object types.
+src/hooks/educator/useEducatorStudents.ts(68,57): error TS2339: Property 'created_at' does not exist on type 'never'.
+src/hooks/educator/useEducatorStudents.ts(69,53): error TS2339: Property 'overall_status' does not exist on type 'never'.
+src/hooks/educator/useEducatorStudents.ts(70,51): error TS2339: Property 'health_score' does not exist on type 'never'.
+src/hooks/educator/useNotifications.ts(69,51): error TS2345: Argument of type '{ read: boolean; }' is not assignable to parameter of type 'never'.
+src/pages/educator/EducatorStudents.tsx(2,62): error TS6133: 'ChevronDown' is declared but its value is never read.
+src/pages/educator/EducatorStudents.tsx(8,1): error TS6133: 'HealthScoreGauge' is declared but its value is never read.
+src/pages/educator/EducatorStudents.tsx(208,41): error TS18048: 'student.healthScore' is possibly 'undefined'.
+src/pages/educator/EducatorStudents.tsx(209,45): error TS18048: 'student.healthScore' is possibly 'undefined'.
+
